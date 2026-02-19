@@ -1,0 +1,4 @@
+aiogram
+aiohttp
+backoff
+psutil
